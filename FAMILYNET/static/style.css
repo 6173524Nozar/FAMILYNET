@@ -1,0 +1,416 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f8f7;
+    color: #183b3a;
+    direction: rtl;
+}
+/* تنسيق الصفحة الرئيسية */
+.top-header {
+    background: #ffffff;
+    padding: 25px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e5eeee;
+}
+
+.top-header h1 {
+    color: #168b78;
+    font-size: 26px;
+}
+
+.top-header p {
+    color: #66817d;
+}
+/* القائمة الجانبية */
+.sidebar {
+    width: 250px;
+    background: #ffffff;
+    min-height: 100vh;
+    padding: 25px 20px;
+    position: fixed;
+    right: 0;
+    top: 0;
+    border-left: 1px solid #e5eeee;
+}
+  .sidebar h2 {
+    font-size: 18px;
+    color: #168b78;
+    margin-bottom: 25px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    padding: 14px 12px;
+    margin-bottom: 8px;
+    color: #45615e;
+    cursor: pointer;
+    border-radius: 8px;
+}
+/* المحتوى الرئيسي */
+.main-content {
+    margin-right: 250px;
+    padding: 35px;
+}
+
+.main-content h2 {
+    font-size: 26px;
+    color: #183b3a;
+    margin-bottom: 12px;
+}
+
+.main-content p {
+    color: #66817d;
+    font-size: 16px;
+} 
+/* بطاقات لوحة التحكم */
+.dashboard-cards {
+    display: flex;
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.card {
+    background: #ffffff;
+    flex: 1;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.card h3 {
+    color: #168b78;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #45615e;
+    font-size: 16px;
+} 
+/* تأثير عند المرور على عناصر القائمة */
+.sidebar li:hover {
+    background: #e8f5f1;
+    color: #168b78;
+} 
+.sidebar li:first-child {
+    background: #e8f5f1;
+    color: #168b78;
+    font-weight: bold;
+}
+.card {
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+@media (max-width: 768px) {
+    .dashboard-cards {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 200px;
+    }
+
+    .main-content {
+        margin-right: 200px;
+    }
+}
+.card {
+    border: 1px solid #e1efeb;
+}
+/* تنسيق إحصائيات الاستخدام الأسبوعية */
+.weekly-stats {
+    background: #ffffff;
+    margin-top: 35px;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e1efeb;
+}
+
+.weekly-stats h2 {
+    color: #168b78;
+    margin-bottom: 20px;
+}
+
+.stats-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.stat-box {
+    background: #e8f5f1;
+    padding: 18px;
+    border-radius: 10px;
+    text-align: center;
+    flex: 1;
+    min-width: 100px;
+}
+
+.stat-box h3 {
+    color: #168b78;
+    margin-bottom: 10px;
+}
+
+.stat-box p {
+    color: #45615e;
+}
+/* تنسيق حالة حماية الإنترنت */
+.protection-status {
+    background: #ffffff;
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e1efeb;
+}
+
+.protection-status h2 {
+    color: #168b78;
+    margin-bottom: 15px;
+}
+
+.protection-status p {
+    color: #168b78;
+    font-weight: bold;
+    background: #e8f5f1;
+    padding: 12px;
+    border-radius: 8px;
+} 
+/* تنسيق التنبيهات الأمنية */
+.security-alerts {
+    background: #ffffff;
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e1efeb;
+}
+
+.security-alerts h2 {
+    color: #168b78;
+    margin-bottom: 15px;
+}
+
+.security-alerts p {
+    color: #45615e;
+    background: #e8f5f1;
+    padding: 12px;
+    border-radius: 8px;
+} 
+/* تنسيق إدارة أجهزة العائلة */
+.devices-section {
+    background: #ffffff;
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e1efeb;
+}
+
+.devices-section h2 {
+    color: #168b78;
+    margin-bottom: 20px;
+}
+
+.device-card {
+    background: #e8f5f1;
+    padding: 18px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+}
+
+.device-card h3 {
+    color: #168b78;
+    margin-bottom: 8px;
+}
+
+.device-card p {
+    color: #45615e;
+} 
+/* تنسيق إدارة وقت الاستخدام */
+.time-management {
+    background: #ffffff;
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e1efeb;
+}
+
+.time-management h2 {
+    color: #168b78;
+    margin-bottom: 20px;
+}
+
+.time-card {
+    background: #e8f5f1;
+    padding: 18px;
+    border-radius: 10px;
+}
+
+.time-card h3 {
+    color: #168b78;
+    margin-bottom: 10px;
+}
+
+.time-card p {
+    color: #45615e;
+}
+/* تنسيق إدارة التطبيقات */
+.apps-management {
+    background: #ffffff;
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e1efeb;
+}
+
+.apps-management h2 {
+    color: #168b78;
+    margin-bottom: 20px;
+}
+
+.app-card {
+    background: #e8f5f1;
+    padding: 18px;
+    border-radius: 10px;
+}
+
+.app-card h3 {
+    color: #168b78;
+    margin-bottom: 10px;
+}
+
+.app-card p {
+    color: #45615e;
+} 
+/* تنسيق التقارير والإحصائيات */
+.reports-section {
+    background: #ffffff;
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e1efeb;
+}
+
+.reports-section h2 {
+    color: #168b78;
+    margin-bottom: 20px;
+}
+
+.report-card {
+    background: #e8f5f1;
+    padding: 18px;
+    border-radius: 10px;
+}
+
+.report-card h3 {
+    color: #168b78;
+    margin-bottom: 12px;
+}
+
+.report-card p {
+    color: #45615e;
+    margin-bottom: 10px;
+} 
+/* تنسيق سجل الأنشطة */
+.activity-log {
+    background: #ffffff;
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e1efeb;
+}
+
+.activity-log h2 {
+    color: #168b78;
+    margin-bottom: 20px;
+}
+
+.activity-card {
+    background: #e8f5f1;
+    padding: 18px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+}
+
+.activity-card p {
+    color: #45615e;
+    margin-bottom: 8px;
+}
+
+.activity-card span {
+    color: #168b78;
+    font-size: 13px;
+}
+/* تنسيق إعدادات النظام */
+.settings-section {
+    background: #ffffff;
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e1efeb;
+}
+
+.settings-section h2 {
+    color: #168b78;
+    margin-bottom: 20px;
+}
+
+.setting-card {
+    background: #e8f5f1;
+    padding: 18px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+}
+
+.setting-card h3 {
+    color: #168b78;
+    margin-bottom: 10px;
+}
+
+.setting-card p {
+    color: #45615e;
+}
+/* تنسيق حظر المواقع الإلكترونية */
+.website-blocking {
+background: #ffffff;
+margin-top: 25px;
+padding: 25px;
+border-radius: 12px;
+border: 1px solid #e1efeb;
+}
+
+.website-blocking h2 {
+color: #168b78;
+font-size: 20px;
+margin-bottom: 20px;
+}
+
+.website-card {
+background: #e8f5f1;
+padding: 18px;
+border-radius: 10px;
+}
+
+.website-card h3 {
+color: #168b78;
+font-size: 16px;
+margin-bottom: 10px;
+}
+
+.website-card p {
+color: #45615e;
+margin: 0;
+}

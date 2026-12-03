@@ -1,0 +1,180 @@
+ <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAMILYNET | لوحة التحكم</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+ <header class="top-header">
+    <h1>FAMILYNET</h1>
+    <p>نظام ذكي لحماية الأسرة</p>
+</header>
+  <aside class="sidebar">
+    <h2>القائمة الرئيسية</h2>
+
+    <nav>
+        <ul>
+            <li>الرئيسية</li>
+            <li>أجهزة العائلة</li>
+            <li>إدارة الوقت</li>
+            <li>حظر المواقع</li>
+            <li>إدارة التطبيقات</li>
+            <li>التنبيهات</li>
+            <li>التقارير والإحصائيات</li>
+            <li>الإعدادات</li>
+        </ul>
+    </nav>
+</aside>
+ <main class="main-content">
+
+    <h2>مرحباً بك في FAMILYNET</h2>
+    <p>معاً نحو بيئة رقمية آمنة لأطفالنا</p>
+<section class="dashboard-cards">
+
+    <div class="card">
+        <h3>أجهزة العائلة</h3>
+        <p>3 أجهزة متصلة</p>
+    </div>
+
+    <div class="card">
+        <h3>حالة الحماية</h3>
+        <p>الحماية نشطة</p>
+    </div>
+
+    <div class="card">
+        <h3>التنبيهات</h3>
+        <p>لا توجد تنبيهات جديدة</p>
+    </div>
+
+</section>
+<section class="weekly-stats">
+    <h2>إحصائيات الاستخدام الأسبوعية</h2>
+    <div class="stats-row">
+        <div class="stat-box">
+    <h3>الأحد</h3>
+    <p>ساعتان</p>
+</div>
+<div class="stat-box">
+    <h3>الاثنين</h3>
+    <p>3 ساعات</p>
+</div>
+<div class="stat-box">
+    <h3>الثلاثاء</h3>
+    <p>ساعة واحدة</p>
+</div>
+<div class="stat-box">
+    <h3>الأربعاء</h3>
+    <p>ساعتان</p>
+</div>
+<div class="stat-box">
+    <h3>الخميس</h3>
+    <p>ساعة ونصف</p>
+</div>
+<div class="stat-box">
+    <h3>الجمعة</h3>
+    <p>3 ساعات</p>
+</div>
+<div class="stat-box">
+    <h3>السبت</h3>
+    <p>ساعتان</p>
+</div>
+    </div>
+</section>
+<section class="protection-status">
+    <h2>حالة حماية الإنترنت</h2>
+    <p>الحماية نشطة</p>
+</section>
+<section class="security-alerts">
+    <h2>التنبيهات الأمنية</h2>
+    <p>لا توجد تهديدات أمنية حالياً</p>
+</section>
+{% for device in devices %}
+<div class="device-card">
+    <h3>{{ device.name }}</h3>
+    <p>حالة الجهاز: {{ device.status }}</p>
+</div>
+{% else %}
+<p>لا توجد أجهزة مسجلة حالياً.</p>
+{% endfor %}
+
+<h3>الأجهزة المكتشفة على الشبكة</h3>
+
+{% for ip in devices_found %}
+<div class="device-card">
+    <h3>جهاز مكتشف</h3>
+    <p>عنوان IP: {{ ip }}</p>
+    <p>الحالة: متصل بالشبكة</p>
+</div>
+{% else %}
+<p>لم يتم اكتشاف أجهزة جديدة.</p>
+{% endfor %}
+<section class="time-management">
+    <h2>إدارة وقت استخدام الأجهزة</h2>
+    <div class="time-card">
+        <h3>الوقت اليومي المسموح</h3>
+        <p>3 ساعات يومياً</p>
+    </div>
+</section>
+<section class="website-blocking">
+    <h2>حظر المواقع الإلكترونية</h2>
+
+    <div class="website-card">
+        <h3>المواقع المحظورة</h3>
+        <p>لا توجد مواقع محظورة حالياً</p>
+    </div>
+</section>
+<section class="apps-management">
+    <h2>إدارة التطبيقات</h2>
+
+    <div class="app-card">
+        <h3>التطبيقات المسموح بها</h3>
+        <p>تطبيقات العائلة</p>
+    </div>
+</section>
+<section class="reports-section">
+    <h2>التقارير والإحصائيات</h2>
+
+    <div class="report-card">
+        <h3>ملخص النشاط اليومي</h3>
+        <p>إجمالي الاستخدام: 3 ساعات</p>
+        <p>الأجهزة المتصلة: جهازان</p>
+        <p>التنبيهات الأمنية: لا توجد تنبيهات</p>
+    </div>
+</section>
+<section class="activity-log">
+    <h2>سجل الأنشطة</h2>
+
+    <div class="activity-card">
+        <p>تم اتصال هاتف ذكي بالشبكة</p>
+        <span>08:30 صباحاً</span>
+    </div>
+
+    <div class="activity-card">
+        <p>تم حظر محاولة دخول موقع غير مسموح</p>
+        <span>10:15 صباحاً</span>
+    </div>
+
+    <div class="activity-card">
+        <p>تم تحديث إعدادات الحماية</p>
+        <span>11:00 صباحاً</span>
+    </div>
+</section>
+<section class="settings-section">
+    <h2>إعدادات النظام</h2>
+
+    <div class="setting-card">
+        <h3>التنبيهات الأمنية</h3>
+        <p>التنبيهات مفعّلة</p>
+    </div>
+
+    <div class="setting-card">
+        <h3>حالة الحماية</h3>
+        <p>الحماية نشطة</p>
+    </div>
+</section>
+
+</main>
+</body>   
+</html>
